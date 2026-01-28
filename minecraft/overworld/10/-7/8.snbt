@@ -1,1 +1,1 @@
-{Name:"minecraft:oak_door",Properties:{facing:"east",half:"lower",hinge:"left",open:"false",powered:"false"}}
+{Name:"minecraft:oak_door",Properties:{facing:"east",half:"lower",hinge:"right",open:"false",powered:"false"}}
